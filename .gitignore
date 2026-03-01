@@ -1,0 +1,9 @@
+# Credenciales reales - NUNCA subir al repo
+.env
+
+# Certificados SSL generados localmente
+docker/nginx/ssl/
+
+# Archivos del sistema
+.DS_Store
+*.swp
